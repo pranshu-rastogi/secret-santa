@@ -41,7 +41,7 @@ function renderPeople(count) {
 detailsForm.addEventListener('submit', event => {
   event.preventDefault();
   const count = Number($('count').value);
-  if (!Number.isInteger(count) || count < 2 || count > 20) { $('count').setCustomValidity('Choose between 2 and 20 players.'); $('count').reportValidity(); return; }
+  if (!Number.isInteger(count) || count < 2 || count > 19) { $('count').setCustomValidity('Choose between 2 and 19 players.'); $('count').reportValidity(); return; }
   $('count').setCustomValidity('');
   if (!$('budget').value.trim()) { $('budget').setCustomValidity('Enter a budget.'); $('budget').reportValidity(); return; }
   renderPeople(count);
